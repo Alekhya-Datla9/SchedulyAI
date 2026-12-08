@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "id": "e1",
+      "title": "Computer Science Lecture",
+      "type": "class",
+      "date": "2026-12-07",
+      "start": "09:00",
+      "end": "10:00",
+      "protected": true
+    },
+    {
+      "id": "e2",
+      "title": "Mathematics Lecture",
+      "type": "class",
+      "date": "2026-12-07",
+      "start": "11:00",
+      "end": "12:00",
+      "protected": true
+    },
+    {
+      "id": "e3",
+      "title": "Physics Exam",
+      "type": "exam",
+      "date": "2026-12-10",
+      "start": "10:00",
+      "end": "12:00",
+      "protected": true
+    },
+    {
+      "id": "e4",
+      "title": "Study: Data Structures",
+      "type": "study",
+      "date": "2026-12-07",
+      "start": "10:00",
+      "end": "11:00",
+      "protected": false
+    },
+    {
+      "id": "e5",
+      "title": "Personal Commitment",
+      "type": "personal",
+      "date": "2026-12-07",
+      "start": "14:00",
+      "end": "15:00",
+      "protected": true
+    }
+  ]
+}

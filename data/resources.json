@@ -1,0 +1,34 @@
+[
+  {
+    "subject": "Computer Science",
+    "topic": "Data Structures",
+    "type": "Notes",
+    "title": "Data Structures overview",
+    "description": "Local starter notes and topic checklist.",
+    "url": "https://www.geeksforgeeks.org/data-structures/"
+  },
+  {
+    "subject": "Computer Science",
+    "topic": "Data Structures",
+    "type": "Practice",
+    "title": "Data Structures practice",
+    "description": "Practice problems for common data-structure concepts.",
+    "url": "https://leetcode.com/"
+  },
+  {
+    "subject": "Mathematics",
+    "topic": "Calculus",
+    "type": "Video",
+    "title": "Calculus learning videos",
+    "description": "Video lessons and worked examples.",
+    "url": "https://www.khanacademy.org/math/calculus-1"
+  },
+  {
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "type": "Documentation",
+    "title": "OpenStax University Physics",
+    "description": "Free textbook material for physics topics.",
+    "url": "https://openstax.org/subjects/science"
+  }
+]
